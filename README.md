@@ -10,3 +10,4 @@
 
 - **Török Dávid:** https://zsnkn.github.io/vizsgaremek/pages/torok-david.html
 - **Szárneczky Dominik:** https://zsnkn.github.io/vizsgaremek/pages/szarneczky-dominik.html
+- **Körtélyesi Szilárd:** https://zsnkn.github.io/vizsgaremek/pages/kortelyesi-szilard.html
