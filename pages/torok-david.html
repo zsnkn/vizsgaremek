@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sorozat</title> <!-- CHANGE 1: the name of your screen -->
+</head>
+<body>
+  <h1>Sorozat</h1> <!-- CHANGE 1: here too -->
+
+  <table>
+    <thead>
+      <tr> <!-- CHANGE 3: one th per column you show -->
+        <th>Sorszám</th>
+        <th>Súly</th>
+        <th>Ismétlés</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "../data/sorozat.json"; // CHANGE 2: your file
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        const row = document.createElement("tr");
+
+        // CHANGE 4: one block per column, with your keys (nev, ar, perc...)
+        const cell1 = document.createElement("td");
+        cell1.textContent = list[i].sorszam + ".";
+        row.appendChild(cell1);
+
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].suly + " kg";
+        row.appendChild(cell2);
+
+        const cell3 = document.createElement("td");
+        cell3.textContent = list[i].ismetles + " db";
+        row.appendChild(cell3);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
