@@ -1,0 +1,6 @@
+[
+  { "id": 1, "felhasznalo_id": 21, "datum": "2026-11-24", "megjegyzes": "Vállnap, jól ment a nyomás." },
+  { "id": 2, "felhasznalo_id": 21, "datum": "2026-11-26", "megjegyzes": "Hát edzés, kicsit fáradt voltam." },
+  { "id": 3, "felhasznalo_id": 21, "datum": "2026-11-28", "megjegyzes": "Mell és láb, új súly guggolásban." },
+  { "id": 4, "felhasznalo_id": 22, "datum": "2026-12-01", "megjegyzes": "Otthoni edzés, csak saját testsúly." }
+]
