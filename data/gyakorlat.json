@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nev": "Fekvenyomás",
+    "izomcsoport": "mell",
+    "leiras": "Alapvető mellgyakorlat rúddal."
+  },
+  {
+    "id": 2,
+    "nev": "Guggolás",
+    "izomcsoport": "láb",
+    "leiras": "Teljes testet megmozgató alsótest gyakorlat."
+  },
+  {
+    "id": 3,
+    "nev": "Húzódzkodás",
+    "izomcsoport": "hát",
+    "leiras": "Saját testsúlyos felsőtest hátgyakorlat."
+  },
+  {
+    "id": 4,
+    "nev": "Vállból nyomás",
+    "izomcsoport": "váll",
+    "leiras": "Fej fölé nyomás kézisúlyzóval vagy rúddal."
+  }
+]

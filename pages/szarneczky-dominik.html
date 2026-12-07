@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotter - Gyakorlatok</title>
+</head>
+<body>
+  <h1>Spotter Gyakorlatok</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Gyakorlat neve</th>
+        <th>Izomcsoport</th>
+        <th>Leírás</th>
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <script>
+    const address = "../data/gyakorlat.json";
+
+    async function load() {
+      const response = await fetch(address);
+      const list = await response.json();
+      const tbody = document.getElementById("rows");
+
+      for (let i = 0; i < list.length; i++) {
+        const row = document.createElement("tr");
+
+        const cell1 = document.createElement("td");
+        cell1.textContent = list[i].nev;
+        row.appendChild(cell1);
+
+        const cell2 = document.createElement("td");
+        cell2.textContent = list[i].izomcsoport;
+        row.appendChild(cell2);
+
+        const cell3 = document.createElement("td");
+        cell3.textContent = list[i].leiras;
+        row.appendChild(cell3);
+
+        tbody.appendChild(row);
+      }
+    }
+
+    load();
+  </script>
+</body>
+</html>
