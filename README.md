@@ -9,4 +9,4 @@
 # Live Pages
 
 - **Török Dávid:** https://zsnkn.github.io/vizsgaremek/pages/torok-david.html
-- **Szárneczky Dominik:** https://DominikSz313.github.io/vizsgaremek/pages/szarneczky-dominik.html
+- **Szárneczky Dominik:** https://zsnkn.github.io/vizsgaremek/pages/szarneczky-dominik.html
